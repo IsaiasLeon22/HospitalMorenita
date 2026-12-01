@@ -1,4 +1,4 @@
-# HospitalMorenita# Sistema de Gestión Hospitalaria (HospitalMorenita)
+# Sistema de Gestión Hospitalaria (HospitalMorenita)
 
 Aplicación web integral desarrollada en **PHP** y **MySQL** para la administración de servicios médicos, gestión de compras, agenda/contacto y comunicación en línea.
 
@@ -16,3 +16,8 @@ Aplicación web integral desarrollada en **PHP** y **MySQL** para la administrac
 1. Clona el repositorio dentro de la carpeta pública de tu servidor local (ej. `htdocs` en XAMPP o `www` en WAMP):
    ```bash
    git clone [https://github.com/IsaiasLeon22/HospitalMorenita.git](https://github.com/IsaiasLeon22/HospitalMorenita.git)
+Importa el archivo script.sql en tu gestor de base de datos (phpMyAdmin o MySQL Workbench).
+
+Verifica los parámetros de conexión a la base de datos en la carpeta Clases / Controladores.
+
+Inicia Apache y MySQL, y abre http://localhost/HospitalMorenita en tu navegador.
